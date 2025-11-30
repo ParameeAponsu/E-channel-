@@ -1,0 +1,132 @@
+<!-- IT22266682 P.S. Aponsu -->
+<!DOCTYPE html>
+<html>
+
+<head> 
+    <link rel="stylesheet" href="css/homeDesigns.css">
+    <link rel="stylesheet" href="css/reservation.css">
+    <script src="js/reservation.js"></script>
+	<title>Reservation</title>
+</head>
+
+<body>
+    
+    <!--navBar-->    
+    <div class="nav-bar">
+        <ul>
+            <li><a href="home.html"><img class="logo" src="images/logo.jpeg"></a></li>
+            <li id="nav"><a href="#">Services</a></li>
+            <li id="nav"><a href="#">Find Doctors</a></li>
+            <li id="nav"><a href="#">Find Medicine</a></li>
+            <li id="nav"><a href="#">Help</a></li>
+            <li id="nav"><a href="register.html">Register</a></li>
+        </ul>
+        <button id="login_btn">
+            <a href="login.html" >LOGIN</a>
+         </button>
+	</div>
+
+
+    <div class="background">
+    <!--navBarend-->
+    <br>
+    <br>  
+    <br>
+    <br>
+    <br>
+
+    <center>
+    <div class="reservation-box">
+
+    <h2>RESERVATION</h2>
+
+    <form id="reservation-form" method="post" action="reservation_create.php" onsubmit="return thankyou()">
+        First Name : <br/>
+		<input type = "text" name="firstname" placeholder="First Name" required> <br/>
+        
+		Last Name : <br/>
+		<input type = "text" name="lastname" placeholder="Last Name" required> <br/>
+
+		Mobile number: <br/>
+		<input type="phone" name="mobile" pattern="[0-9]{10}" placeholder="Mobile Number" required><br/>
+
+		Email : <br/>
+		<input type="email" name="text" id="text" placeholder="E-mail Address" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,3}$"><br/>
+
+		Address : <br/>
+		<textarea = "address" rows="3" cols="30" required> </textarea><br/><br/>
+
+        Doctor : </br>
+		<input type = "text" name="doctor-name" placeholder="Doctor" > <br/>
+
+		Appointment-date : <br/>
+		<input type="date" id="date" required><br/>
+
+        Appointment-time
+        <input type="time" id="appointment-time" required></p></br>
+        
+        <input type ="submit" id ="submit" name="submit" placeholder="button"><br><br>
+        
+    </form>
+    </div>
+    </center>
+    </div>
+
+    <div id="reservationStatus"></div>
+    </div>
+</body>  
+
+<!--footer-->
+<footer>
+<hr class="f-hr">
+<br><br>
+<p class="footer">
+<div class="f-lists">
+    <ul class="f-li1">
+    <li><b>e Doc</b></li>
+    <li><a href="#home">About us</a></li>
+    <li><a href="#home">Services</a></li>
+    <li><a href="#home">Careers</a></li>
+    <li><a href="#home">Services</a></li>
+    <li><a href="contact us.html">Contact Us</a></li>
+    <p class="f-call">CALL NOW :<br>+94 112 634 821/<br>+94 112 634 822</p>
+    </ul>
+
+    <ul class="f-li2">
+    <li><b>For patients</b></li>
+    <li><a href="#home">Search for doctors</a></li>
+    <li><a href="#home">Search for clinics</a></li>
+    <li><a href="#home">Serch for hopitals</a></li>
+    <li><a href="#home">Test reports</a></li>
+    <li><a href="#home">Primium Packages</a></li>
+    <li><a href="#home">Health issues</a></li>
+    <li><a href="#home">Health app</a></li>
+    </ul>
+
+    <ul class="f-li3">
+    <li><b>More</b></li>
+    <li><a href="#home">Help</a></li>
+    <li><a href="#home">Terms & conditions</a></li>
+    <li><a href="#home">Privacy policy</a></li>
+    <li><a href="#home">Developers</a></li>
+    <li><a href="#home">F&Q</a></li>
+    </ul>
+    
+    <ul class="f-li4">
+    <li><b>Social</b></li>
+    <li><a href="#home">Facebook</a></li>
+    <li><a href="#home">Instagram</a></li>
+    <li><a href="#home">Twitter</a></li>
+    <li><a href="#home">Linkdin</a></li>
+    <li><a href="#home">Youtube</a></li>
+    <li><a href="#home">Github</a></li>
+    </ul>
+</div>
+
+<div class="f-logo">
+<img src="images/f-logo.jpeg" alt="e-doc" height="150px" width="250px">
+</div>
+</p>
+</footer>
+<!--footerEnd-->
+</html>

@@ -1,0 +1,136 @@
+<!-- IT22266682 P.S. Aponsu -->
+<!DOCTYPE html>
+<html>
+
+<head> 
+    <link rel="stylesheet" href="css/contactUs.css">
+    <link rel="stylesheet" href="css/homeDesigns.css">
+    <script src="js/contactUs.js"></script>
+	<title>Contact Us-</title>
+</head>
+
+<body>
+    
+    <!--navBar-->    
+    <div class="nav-bar">
+        <ul>
+            <li><a href="home.html"><img class="logo" src="images/logo.jpeg"></a></li>
+            <li id="nav"><a href="#">Services</a></li>
+            <li id="nav"><a href="doctor.html">Find Doctors</a></li>
+            <li id="nav"><a href="#">Find Medicine</a></li>
+            <li id="nav"><a href="#">Help</a></li>
+            <li id="nav"><a href="register.html">Register</a></li>
+
+            <button id="login_btn">
+                <a href="Login.html" >LOGIN</a>
+            </button>
+        </ul>
+    
+	</div>
+
+    <div class="background">
+    
+    <center>
+    <div class="contactUs-box" method="post" onsubmit="return message()">
+        
+        <h2>CONTACT US</h2>
+    
+    <h3>Ask Your Question:</h3>
+		<form id="contactUsForm" >
+            Name : <br/>
+		    <input type = "text" name="name" placeholder="Name" required> <br/><br/>
+
+            Mobile number: <br/>
+            <input type="tel" name="mobile" pattern="[0-9]{10}" placeholder="Mobile Number" required> <br/><br/>
+
+            Email : <br/>
+            <input type="email" id="myEmail" name="email" placeholder="E-mail Address" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,3}$"> <br/><br/>
+
+            Message : <br/>
+		    <textarea = "message" rows="8" cols="50" placeholder="Message" required> </textarea><br/><br/>
+
+            <p><input type="submit" value="Submit"></p>
+        </form>
+	</center>
+    </div>
+    
+   
+	<br></br>
+	<br></br>
+	<br></br>
+   
+		<div class="contact-info">
+            
+            <div class="div_contact">
+                <label id="l1"><img src="../src/images/tel.jpg" width="22px" height="25px"></label>
+                <p class="pp">+94 112 634 821/<br>+94 112 634 822</p>
+            </div>
+			
+            
+            <div class="div_contact">
+                <label id="l2"><img src="../src/images/email.png" width="25px" height="25px"style="margin-left:-5px;"></label>
+                <p class="pp">edoc@gmail.com</p>
+            </div>
+			
+            <div class="div_contact">
+                <label id="l3"><img src="../src/images/location.png" width="20px" height="20px"></label>
+                <p class="pp">123 Park Street, Colombo 7</p>
+            </div>
+        </div>
+    </div>        
+    </div>
+</body>  
+    <!--footer-->
+    <footer>
+    <hr class="f-hr">
+    <br><br>
+    <p class="footer">
+    <div class="f-lists">
+        <ul class="f-li1">
+        <li><b>e Doc</b></li>
+        <li><a href="#home">About us</a></li>
+        <li><a href="#home">Services</a></li>
+        <li><a href="#home">Careers</a></li>
+        <li><a href="#home">Services</a></li>
+        <li><a href="contact us.html">Contact Us</a></li>
+        <p class="f-call">CALL NOW :<br>+94 112 634 821/<br>+94 112 634 822</p>
+        </ul>
+
+        <ul class="f-li2">
+        <li><b>For patients</b></li>
+        <li><a href="#home">Search for doctors</a></li>
+        <li><a href="#home">Search for clinics</a></li>
+        <li><a href="#home">Serch for hopitals</a></li>
+        <li><a href="#home">Test reports</a></li>
+        <li><a href="#home">Primium Packages</a></li>
+        <li><a href="#home">Health issues</a></li>
+        <li><a href="#home">Health app</a></li>
+        </ul>
+
+        <ul class="f-li3">
+        <li><b>More</b></li>
+        <li><a href="#home">Help</a></li>
+        <li><a href="#home">Terms & conditions</a></li>
+        <li><a href="#home">Privacy policy</a></li>
+        <li><a href="#home">Developers</a></li>
+        <li><a href="#home">F&Q</a></li>
+        </ul>
+        
+        <ul class="f-li4">
+        <li><b>Social</b></li>
+        <li><a href="#home">Facebook</a></li>
+        <li><a href="#home">Instagram</a></li>
+        <li><a href="#home">Twitter</a></li>
+        <li><a href="#home">Linkdin</a></li>
+        <li><a href="#home">Youtube</a></li>
+        <li><a href="#home">Github</a></li>
+        </ul>
+    </div>
+
+    <div class="f-logo">
+    <img src="images/f-logo.jpeg" alt="e-doc" height="150px" width="250px">
+    </div>
+    </p>
+    </footer>
+    <!--footerEnd-->
+</html>

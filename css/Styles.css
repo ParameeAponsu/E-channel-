@@ -1,0 +1,125 @@
+  /* IT22050212 L.M. Karunaweera */
+/* Header */
+.nav-bar ul li a img {
+    width: 150px;
+    height: 60px;
+    margin-right: 10px;
+  }
+
+.nav-bar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;overflow: hidden;
+    background-color: white;
+  }
+
+  .nav-bar li {
+    float: left;
+  }
+
+  .nav-bar a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    
+  }
+
+.nav-bar {
+    position: absolute;
+    z-index: 99;
+    position: fixed;
+    display: flex;
+    display: inline;
+    left: 0%;
+    right: 0%;
+    top: 0%;
+}
+
+.nav-bar a:hover {
+    font-weight: bold;
+}
+
+.profile a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.profile {
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: 10%;
+    right: 1%;
+}
+
+
+.f-hr {
+    border: 5px solid rgb(184, 182, 182);
+}
+
+
+
+
+/* Footer */
+
+.footer {
+    display: flex;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+.f-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.f-lists {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.f-li1,
+.f-li2,
+.f-li3,
+.f-li4 {
+    list-style-type: none;
+    padding: 0; margin: 0;
+    overflow: hidden;
+    background-color: white;
+    margin-left: 50px;
+    margin-right: 90px;
+}
+
+.f-li1 li a,
+.f-li2 li a,
+.f-li3 li a,
+.f-li4 li a {
+    display: block;
+    color: black;
+    padding: 2px 2px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.f-lists a:hover {
+    text-decoration: underline;
+}
+
+.f-call {
+    position: fixed;
+    bottom: 15px;
+    left: 50px;
+    font-size: 18px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    color: grey;
+}

@@ -1,0 +1,44 @@
+  /* IT22050212 L.M. Karunaweera */
+.doc{
+    padding-top: 7px;
+    margin: auto;
+    column-count: 4;
+    column-width: 100%;
+    column-rule-width: 2px;
+    column-gap: 5px;
+    background-image: url(imagesL/doc\ b.jpg);
+    background-size:auto;
+    margin: auto;
+}
+.Phycologist{
+    padding-left: 10%;
+    padding-top: 50%;
+    font-size: medium;
+    font-family:sans-serif;
+    border-radius: 3px;
+    border-image-width: 2px;
+    border-color: black;
+    
+}
+.Surge{
+    padding-left: 10%;
+    padding-top: 50%;
+    font-size: medium;
+    font-family:sans-serif;
+    
+}
+.cardio{
+    padding-left: 10%;
+    padding-top: 50%;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+  
+}
+.ped{
+    padding-left: 10%;
+    padding-top: 50%;
+    font-size: medium;
+    font-family:sans-serif;
+    
+
+}

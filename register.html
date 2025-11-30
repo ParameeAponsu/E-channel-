@@ -1,0 +1,152 @@
+<!-- IT22129376 W A C S WIJESINGHE-->
+<!DOCTYPE html>
+<html>
+
+
+<head>
+    <title>Sign Up</title>
+    
+    <link rel="stylesheet" href="css/homeDesigns.css">
+    <link rel="stylesheet" href="css/register.css">
+    <script src="js/register.js"></script>
+</head>
+
+<body>
+    <!--Header-->
+    <div class="nav-bar">
+    <ul>
+     <li><a href="home.html"><img class="logo" src="images/logo.jpeg"></a></li>
+     <li class="aling"><a href="#home">Services</a></li>
+     <li class="aling"><a href="doctor.html">Find Doctors</a></li>
+     <li class="aling"><a href="#contact">Find Medicine</a></li>
+     <li class="aling"><a href="#about">Help</a></li>
+     <li class="aling"><a href="register.html">Register</a></li>
+     </ul>
+     <button id="login_btn">
+            <a href="login.html" >LOGIN</a>
+         </button>
+    </div>
+    <div class="background">
+    <!--navBarend-->
+    <br>
+    <br>  
+    <br>
+    <br>
+    <br>
+    
+          
+
+    <!--form-->
+    <div class="form">
+        <?php
+        $POST
+        ?>
+        <form id="regform" method="POST" action="php/register.php" onsubmit="return checkPassword()">
+        
+        <div class ="Container">        
+            <p class = "head1">PATIENT REGISTRATION </p>
+            <p>Please fill in this form to create an account.</p>
+            <hr>        
+            <br>
+        
+            <!--form implementation-->
+                                
+                <input type = "text" id = "firstname" name = "FirstName"  placeholder="First Name" required>            
+                <input type = "text" id = "lastname" name = "LastName"  placeholder="Last Name" required>
+                <br>           
+                <input type = "text" id = "username" name = "username"  placeholder="Username" required>                         
+                <input type = "date" id = "birthday" name = "birthday" placeholder="mm/dd/yyyy" required>
+                
+                <label for="Gender">Gender:</label>                
+                <input type="radio" id="Male" name="Gender" value="Male">
+                <label for="Male">Male</label>
+                
+                <input type="radio" id="Female" name="Gender" value="Female">
+                <label for="Female">Female</label>
+                <br>    
+                <input type = "email" id = "email" name = "email"  placeholder="E-mail" required>        
+                <input type = "tel" id = "telnum" name = "telnum"  placeholder="Mobile Number"required>
+                <br>    
+                <input type = "password" id = "password1" name = "password1"  placeholder="Password"required>        
+                <input type = "password" id = "password2" name = "password2"  placeholder="Confirm Password"required>
+                <br>
+                <div id="showPasswords">
+                <input type="checkbox" onclick="showPasswords() "><label>Show Passwords</label>
+                </div>
+                <br>           
+                <input type="checkbox" name="check"  required>
+                <label for ="check" class ="check"> 
+                By creating an account you agree to our <a href="TnC.html" style="color:blue">Terms & Privacy</a></label>.
+                  
+        
+            <div class ="sub"><br><br>        
+                <input type ="submit" id ="submit" name="submit" value="Sign Up" placeholder="button"><br><br>
+            </div>
+
+            <br>
+            <p>Already have an account ? <a href="Login.html">Log in</a></p>   
+
+        </div>        
+        </form>
+    </div>   
+    <!--formEnd-->
+    <br>
+    <br> 
+
+</div>    
+    <!--footer-->
+    <footer>
+    <hr class="f-hr">
+    <br><br>
+    <p class="footer">
+    <div class="f-lists">
+        <ul class="f-li1">
+        <li><b>e Doc</b></li>
+        <li><a href="#">- About us</a></li>
+        <li><a href="#">- Services</a></li>
+        <li><a href="#">- Careers</a></li>
+        <li><a href="#"> - Services</a></li>
+        <li><a href="contact us.html">Contact Us</a></li>
+        <p class="f-call">CALL NOW :<br>+94 111111111/<br>+94 11000000</p>
+        </ul>
+
+        <ul class="f-li2">
+        <li><b>For patients</b></li>
+        <li><a href="doctor.html">Search for doctors</a></li>
+        <li><a href="#">Search for clinics</a></li>
+        <li><a href="#">Serch for hopitals</a></li>
+        <li><a href="#">Test reports</a></li>
+        <li><a href="#">Primium Packages</a></li>
+        <li><a href="#">Health issues</a></li>
+        <li><a href="#">Health app</a></li>
+        </ul>
+
+        <ul class="f-li3">
+        <li><b>More</b></li>
+        <li><a href="#">- Help</a></li>
+        <li><a href="TnC.html">- Terms & conditions</a></li>
+        <li><a href="privacy_policy.html">- Privacy policy</a></li>
+        <li><a href="#">- Developers</a></li>
+        <li><a href="#">- F&Q</a></li>
+        </ul>
+        
+        <ul class="f-li4">
+        <li><b>Social</b></li>
+        <li><a href="#">-- Facebook</a></li>
+        <li><a href="#">-- Instagram</a></li>
+        <li><a href="#">-- Twitter</a></li>
+        <li><a href="#">-- Linkdin</a></li>
+        <li><a href="#">-- Youtube</a></li>
+        <li><a href="#">-- Github</a></li>
+        </ul>
+    </div>
+
+    <div class="f-logo">
+    <img src="images/f-logo.jpeg" alt="e-doc" height="150px" width="250px">
+    </div>
+    </p>
+    </footer>
+    <!--footerEnd-->
+
+</body>
+</html>

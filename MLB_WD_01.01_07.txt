@@ -1,0 +1,69 @@
+Project Link:-
+_______________________________________
+Project Group ID:-MLB_WD_01.01_07
+_______________________________________
+Batch Number:-01.01
+_______________________________________
+Topic :- Online Medical Portal
+_______________________________________
+Team Members & ID Numbers:-
+
+IT22050212 - L.M. Karunaweera
+	Doctors page
+	User profile page
+		-doctor.html
+		-user Profile.html	
+		-doctor.css
+		-User Profile.css
+		-Styles.css
+		-user profile.js
+		-user profile delete.php
+		-user profile up.php	
+_______________________________________
+IT22266682 - P.S. Aponsu
+	Reservation page
+	Contact Us page
+		-reservation.html
+		-contact us.html	
+		-reservation.css
+		-contactUs.css
+		-reservation.js
+		-contactUs.js
+		-reservation.php
+_______________________________________
+IT22129376 - W.A.C.S. Wijesinghe
+	Registration page
+	Terms and Conditions page
+	Privacy policy page
+		-register.html
+		-TnC.html
+		-privacy_policy.html	
+		-reservation.css
+		-register.css
+		-register.js
+		-register.php	
+		-welcome.php
+_______________________________________
+IT22118936 - K.A.E.H.N. Samarasinghe
+	Home page
+	Payment page
+		-home.html
+		-payment.html	
+		-homeDesigns.css
+		-paymentDesigns.css
+		-homeJS.js
+		-paymentJS.js
+		-payment.php
+_______________________________________
+IT22063014 - N.M. Aqeel
+	Login page	
+		-Login.html
+		-Login.css
+		-login.js
+		-paymentJS.js
+		-login_config.php
+		-login_create.php
+		-login_delete.php
+		-login_view.php
+		
+
